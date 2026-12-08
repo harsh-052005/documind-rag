@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.chroma/
+chroma_db/
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.DS_Store
+.agents/
+.claude/
+.codex/
+runtime/
+docs/*
+!docs/sample.txt

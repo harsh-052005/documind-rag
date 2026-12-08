@@ -1,0 +1,11 @@
+**
+!app.py
+!requirements.txt
+!assets/
+!assets/studio.html
+!documind/
+!documind/*.py
+!.streamlit/
+!.streamlit/config.toml
+!docs/
+!docs/sample.txt

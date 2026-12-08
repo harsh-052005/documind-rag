@@ -1,0 +1,16 @@
+[theme]
+base = "dark"
+primaryColor = "#cefb74"
+backgroundColor = "#16151b"
+secondaryBackgroundColor = "#25232d"
+textColor = "#f6f4ef"
+borderColor = "#504b5c"
+baseRadius = "large"
+
+[client]
+toolbarMode = "viewer"
+showErrorDetails = "none"
+
+[server]
+maxUploadSize = 12
+headless = true

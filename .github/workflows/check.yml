@@ -1,0 +1,14 @@
+name: Check DocuMind
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  container:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t documind .
+      - run: docker run --rm -v "$PWD/tests:/app/tests:ro" documind python -m unittest discover -s tests -v
+      - run: |
+          docker run -d --name studio -p 127.0.0.1:8501:8501 documind
+          curl --retry 20 --retry-all-errors --retry-delay 2 --fail http://localhost:8501/_stcore/health

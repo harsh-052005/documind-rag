@@ -1,0 +1,22 @@
+
+RAG stands for Retrieval-Augmented Generation.
+
+RAG allows a language model to retrieve relevant
+information from external documents before generating
+an answer.
+
+The main stages of a RAG pipeline are document loading,
+text chunking, embedding generation, vector storage,
+retrieval, and answer generation.
+
+Embeddings represent text as numerical vectors.
+Text with similar meanings can have similar vector
+representations.
+
+A vector database stores embeddings and their associated
+text. When a user asks a question, the system retrieves
+relevant text chunks from the database.
+
+RAG can help reduce hallucinations by grounding answers
+in retrieved documents. However, it cannot guarantee
+that every answer will be correct.
