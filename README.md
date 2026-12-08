@@ -77,4 +77,4 @@ Read the [Streamlit identity configuration](https://docs.streamlit.io/develop/co
 - `tests/` contains offline regression checks. Run `python -m unittest discover -s tests -v`.
 - `.github/workflows/check.yml` builds the Linux container, runs tests and checks server health on pushes and pull requests.
 
-Choose a GitHub repository and visibility before pushing. The application image includes only explicitly listed runtime files. Keep deployment credentials in your host’s secret store.
+The application image includes only explicitly listed runtime files. Keep deployment credentials in your host’s secret store. For data flows, private vulnerability reporting and source archive verification, see [Security and privacy](SECURITY.md).
