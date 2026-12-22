@@ -1,5 +1,9 @@
 # DocuMind
 
+**[Try the free browser demo ↗](https://documind-harsh-demo.vercel.app/)**
+
+Search sample notes, paste text or open TXT, Markdown, CSV and JSON files locally. The [standalone demo](demo/index.html) ranks exact keyword matches and cites source lines. It runs without sign-in or Gemini. The full app below supports additional formats and generated answers.
+
 DocuMind is a multimodal retrieval-augmented generation (RAG) app. Add documents, voice memos, or images to a session, inspect the text extracted from each source, and ask questions with traceable quotes. Passage search uses local MiniLM embeddings. Cited answers use Gemini with the retrieved passages.
 
 ## Run locally
